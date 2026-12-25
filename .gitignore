@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+venv/
+sample_data/
+.aws/
+AWS_iamuser_credentials.txt
+*accessKeys*
+*.csv
